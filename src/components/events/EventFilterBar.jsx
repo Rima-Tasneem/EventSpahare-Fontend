@@ -55,9 +55,7 @@ export const EventFilterBar = memo(() => {
   const datePickerRef = useRef(null);
 
   useEffect(() => {
-    if (filters.search !== searchVal && filters.search === "") {
-      setSearchVal("");
-    }
+    setSearchVal(filters.search);
   }, [filters.search]);
     useEffect(() => {
     setRange({
